@@ -1,5 +1,5 @@
 #callto-section {
-  background: url("assets/images/callto-bg.jpg") no-repeat center/cover;
+  background: no-repeat center/cover;
   height: 80vh;
   display: flex;
   align-items: center;
@@ -37,4 +37,80 @@
 #callto-section .container a:hover {
   color: #00bfe7;
   background-color: white;
+}
+/* Medium screens: Tablets */
+@media (max-width: 1024px) {
+  #callto-section {
+    height: auto;
+    padding: 50px 20px;
+    justify-content: center;
+  }
+
+  #callto-section .container {
+    max-width: 80%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #callto-section .container h2 {
+    font-size: 36px;
+    line-height: 48px;
+    margin-bottom: 18px;
+  }
+
+  #callto-section .container p {
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+
+  #callto-section .container a {
+    font-size: 14px;
+    padding: 12px 28px;
+  }
+}
+
+/* Small screens: Mobile phones */
+@media (max-width: 768px) {
+  #callto-section {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 15px;
+    height: auto;
+  }
+
+  #callto-section .container h2 {
+    font-size: 28px;
+    line-height: 38px;
+    margin-bottom: 15px;
+  }
+
+  #callto-section .container p {
+    font-size: 12px;
+    margin-bottom: 30px;
+  }
+
+  #callto-section .container a {
+    font-size: 12px;
+    padding: 10px 24px;
+  }
+}
+
+/* Extra small screens: very small mobiles */
+@media (max-width: 480px) {
+  #callto-section .container h2 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  #callto-section .container p {
+    font-size: 11px;
+    margin-bottom: 20px;
+  }
+
+  #callto-section .container a {
+    font-size: 11px;
+    padding: 8px 20px;
+  }
 }

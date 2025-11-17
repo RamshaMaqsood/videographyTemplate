@@ -57,3 +57,93 @@
   line-height: 26px;
   margin: 0px 0px 15px 0px;
 }
+/* Medium screens: Tablets */
+@media (max-width: 1024px) {
+  #counter-section {
+    flex-direction: column;
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  #counter-section .diamond-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  #counter-section .diamond-row .card,
+  #counter-section .diamond-row .card1,
+  #counter-section .diamond-row .card3 {
+    width: 180px;
+    height: 180px;
+    margin-left: 0;
+    transform: rotate(45deg);
+  }
+
+  #counter-section .diamond-row .card .card-content {
+    max-width: 120px;
+  }
+
+  #counter-section .diamond-row .card .card-content h2 {
+    font-size: 48px;
+  }
+
+  #counter-section .diamond-row .card .card-content p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+/* Small screens: Mobile phones */
+@media (max-width: 768px) {
+  #counter-section {
+    flex-direction: column;
+    padding: 40px 10px;
+    height: auto;
+  }
+
+  #counter-section .diamond-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  #counter-section .diamond-row .card {
+    width: 140px;
+    height: 140px;
+  }
+
+  #counter-section .diamond-row .card .card-content {
+    max-width: 100px;
+  }
+
+  #counter-section .diamond-row .card .card-content h2 {
+    font-size: 36px;
+  }
+
+  #counter-section .diamond-row .card .card-content p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
+
+/* Extra small screens: very small mobiles */
+@media (max-width: 480px) {
+  #counter-section {
+    padding: 30px 10px;
+  }
+
+  #counter-section .diamond-row .card {
+    width: 120px;
+    height: 120px;
+  }
+
+  #counter-section .diamond-row .card .card-content h2 {
+    font-size: 28px;
+  }
+
+  #counter-section .diamond-row .card .card-content p {
+    font-size: 11px;
+    line-height: 16px;
+  }
+}

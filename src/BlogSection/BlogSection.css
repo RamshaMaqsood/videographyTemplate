@@ -69,3 +69,94 @@
 #blog-section .lower-container .card a:hover {
   color: #007bff;
 }
+/* Medium screens: Tablets */
+@media (max-width: 1024px) {
+  #blog-section .lower-container {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  #blog-section .lower-container .card {
+    padding: 30px 20px;
+  }
+
+  #blog-section .lower-container .card h4 {
+    font-size: 22px;
+  }
+
+  #blog-section .lower-container .card p {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  #blog-section .upper-container h2 {
+    font-size: 32px;
+  }
+
+  #blog-section .upper-container p {
+    font-size: 14px;
+  }
+}
+
+/* Small screens: Mobile phones */
+@media (max-width: 768px) {
+  #blog-section {
+    padding: 30px 15px;
+  }
+
+  #blog-section .upper-container h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  #blog-section .upper-container p {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  #blog-section .lower-container .card h4 {
+    font-size: 20px;
+  }
+
+  #blog-section .lower-container .card p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  #blog-section .lower-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #blog-section .lower-container .card {
+    padding: 25px 15px;
+  }
+}
+
+/* Extra small screens: very small mobiles */
+@media (max-width: 480px) {
+  #blog-section {
+    padding: 20px 10px;
+  }
+
+  #blog-section .upper-container h2 {
+    font-size: 24px;
+  }
+
+  #blog-section .upper-container p {
+    font-size: 11px;
+  }
+
+  #blog-section .lower-container .card h4 {
+    font-size: 18px;
+  }
+
+  #blog-section .lower-container .card p {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  #blog-section .lower-container .card {
+    padding: 20px 10px;
+  }
+}

@@ -1,5 +1,5 @@
 #hero-section {
-  background: url("assets/images/hero/hero-1.jpg") no-repeat center/cover;
+  background: no-repeat center/cover;
   height: 100vh;
   color: white;
 }
@@ -58,4 +58,89 @@
 #hero-section .btns button:hover {
   color: #007bff;
   cursor: pointer;
+}
+/* Medium screens: Tablets */
+@media (max-width: 1024px) {
+  #hero-section .hero-content h1 {
+    font-size: 32px;
+    width: 60%;
+  }
+
+  #hero-section #hero-content {
+    height: auto;
+    padding: 20px;
+  }
+
+  #hero-section .hero-content button {
+    padding: 8px 15px;
+  }
+
+  #hero-section .btns button {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+
+/* Small screens: Mobile phones */
+@media (max-width: 768px) {
+  #hero-section #hero-content {
+    flex-direction: column;
+    justify-content: flex-start;
+    height: auto;
+    padding: 15px;
+  }
+
+  #hero-section .hero-content h1 {
+    font-size: 28px;
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  #hero-section #header {
+    justify-content: space-between;
+  }
+
+  #hero-section #header button {
+    padding: 5px 8px;
+    font-size: 14px;
+  }
+
+  #hero-section .hero-content button {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  #hero-section .btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #hero-section .btns button {
+    font-size: 12px;
+  }
+}
+
+/* Extra small screens: very small mobiles */
+@media (max-width: 480px) {
+  #hero-section .hero-content h1 {
+    font-size: 24px;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  #hero-section #header button {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+
+  #hero-section .hero-content button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  #hero-section .btns button {
+    font-size: 11px;
+    padding: 4px;
+  }
 }

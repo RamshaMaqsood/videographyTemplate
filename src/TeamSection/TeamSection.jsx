@@ -2,7 +2,8 @@ import './TeamSection.css'
 
 function TeamSection(){
   return <>
-   <section id="team-section">
+   <section id="team-section"
+   style={{ backgroundImage: `url(/assets/images/team-bg.jpg)` }}>
       <div className="staircase-container">
         <div className="label-top">
           <p>Nice to meet</p>

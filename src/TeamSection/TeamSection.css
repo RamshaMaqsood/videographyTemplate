@@ -1,5 +1,4 @@
 #team-section {
-  background-image: url("assets/images/team-bg.jpg");
   padding: 50px 10px 50px 30px;
 }
 #team-section .staircase-container {
@@ -80,4 +79,94 @@
 #team-section .label-bottom a {
   text-decoration: none;
   background: transparent;
+}
+/* Medium screens: Tablets */
+@media (max-width: 1024px) {
+  #team-section .staircase-container {
+    padding-top: 150px;
+  }
+
+  #team-section .staircase-container .image-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  #team-section .staircase-container .image-row .img,
+  #team-section .staircase-container .image-row .img1,
+  #team-section .staircase-container .image-row .img2,
+  #team-section .staircase-container .image-row .img3,
+  #team-section .staircase-container .image-row .img4 {
+    width: 220px;
+    height: 300px;
+    transform: translateY(0); /* remove staircase effect on tablets */
+  }
+
+  #team-section .label-top {
+    position: relative;
+    text-align: center;
+    top: 0;
+    left: 0;
+    margin-bottom: 20px;
+  }
+
+  #team-section .label-bottom {
+    position: relative;
+    bottom: 0;
+    right: 0;
+    text-align: center;
+    margin-top: 20px;
+  }
+}
+
+/* Small screens: Mobile phones */
+@media (max-width: 768px) {
+  #team-section {
+    padding: 40px 10px;
+  }
+
+  #team-section .staircase-container .image-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #team-section .staircase-container .image-row .img {
+    width: 180px;
+    height: 240px;
+    margin-bottom: 15px;
+  }
+
+  #team-section .label-top h2 {
+    font-size: 24px;
+  }
+
+  #team-section .label-top p {
+    font-size: 14px;
+  }
+
+  #team-section .label-bottom .primary-button {
+    padding: 10px 24px;
+    font-size: 13px;
+  }
+}
+
+/* Extra small screens: very small mobiles */
+@media (max-width: 480px) {
+  #team-section .staircase-container .image-row .img {
+    width: 150px;
+    height: 200px;
+  }
+
+  #team-section .label-top h2 {
+    font-size: 20px;
+  }
+
+  #team-section .label-top p {
+    font-size: 12px;
+  }
+
+  #team-section .label-bottom .primary-button {
+    padding: 8px 20px;
+    font-size: 12px;
+  }
 }

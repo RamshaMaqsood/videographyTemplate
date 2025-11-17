@@ -48,7 +48,56 @@ li a {
   gap: 20px;
 }
 
-.social-icons .fa:hover {
+.social-icons .fab:hover {
   cursor: pointer;
   color: #007bff;
+}
+/* Small screens: adjust navbar layout */
+@media (max-width: 768px) {
+  #navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 0;
+  }
+
+  .logo {
+    width: 100px;
+    margin-bottom: 15px;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .links li {
+    padding: 5px 0;
+  }
+
+  .social-icons {
+    margin-top: 10px;
+    gap: 15px;
+  }
+}
+
+/* Extra small screens: mobile phones */
+@media (max-width: 480px) {
+  .layout-width {
+    width: 90%;
+  }
+
+  .links {
+    font-size: 10px;
+    gap: 8px;
+  }
+
+  .social-icons {
+    font-size: 10px;
+    gap: 10px;
+  }
+
+  .logo {
+    width: 80px;
+  }
 }

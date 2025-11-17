@@ -9,11 +9,11 @@ function Footer(){
             <img src="assets/logo.png" alt="" />
           </div>
           <div className="icons">
-          <i className="fa fa-facebook"></i>
-          <i className="fa fa-twitter"></i>
-          <i className="fa fa-dribbble"></i>
-          <i className="fa fa-instagram"></i>
-          <i className="fa fa-youtube-play"></i>
+          <i className="fab fa-facebook-f"></i>
+          <i className="fab fa-twitter"></i>
+          <i className="fab fa-linkedin-in"></i>
+          <i className="fab fa-instagram"></i>
+          <i className="fab fa-youtube"></i>
         </div>
           </div>
         <div className="footer-option">

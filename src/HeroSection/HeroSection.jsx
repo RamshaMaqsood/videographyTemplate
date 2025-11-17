@@ -3,7 +3,9 @@ import Navbar from "../Navbar/Navbar";
 
 function HeroSection(){
 return <>
-<section id="hero-section">
+<section id="hero-section"
+style={{ backgroundImage: `url(/assets/images/hero/hero-1.jpg)` }}
+>
       <Navbar/>
       <main id="hero-content" className="layout-width">
         <header id="header">
