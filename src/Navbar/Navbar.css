@@ -1,0 +1,54 @@
+.layout-width {
+  width: 75%;
+  margin: auto;
+}
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  display: flex;
+  width: 120px;
+}
+
+.logo img {
+  width: 100%;
+}
+
+.links {
+  display: flex;
+  gap: 30px;
+  font-size: 12px;
+}
+
+.links li {
+  list-style: none;
+  padding: 5px 0;
+}
+
+li a {
+  color: white;
+  text-decoration: none;
+}
+
+.links li a:hover {
+  cursor: pointer;
+  color: #007bff;
+}
+.links li:first-child {
+  border-bottom: 2px solid #007bff;
+}
+
+.social-icons {
+  display: flex;
+  font-size: 12px;
+  gap: 20px;
+}
+
+.social-icons .fa:hover {
+  cursor: pointer;
+  color: #007bff;
+}

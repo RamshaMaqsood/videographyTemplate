@@ -1,0 +1,83 @@
+#team-section {
+  background-image: url("assets/images/team-bg.jpg");
+  padding: 50px 10px 50px 30px;
+}
+#team-section .staircase-container {
+  position: relative;
+  padding: 200px 0px 0px 0px;
+}
+#team-section .staircase-container .image-row {
+  display: flex;
+  position: relative;
+}
+#team-section .staircase-container .image-row .img {
+  width: 293px;
+  height: 390px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#team-section .staircase-container .image-row .img1 {
+  transform: translateY(0);
+}
+#team-section .staircase-container .image-row .img2 {
+  transform: translateY(-60px);
+}
+#team-section .staircase-container .image-row .img3 {
+  transform: translateY(-120px);
+}
+#team-section .staircase-container .image-row .img4 {
+  transform: translateY(-180px);
+}
+
+#team-section .label-top {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+#team-section .label-top p {
+  color: #ffffff;
+  display: block;
+  font-size: 16px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+#team-section .label-top h2 {
+  color: #ffffff;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+  padding-bottom: 25px;
+}
+#team-section .label-top h2 span {
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 22px;
+}
+#team-section .label-bottom {
+  position: absolute;
+  bottom: 10px;
+  right: 0;
+  margin-right: 20px;
+}
+#team-section .label-bottom .primary-button {
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 32px 12px;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  z-index: 1;
+  right: 0;
+  border: 1px solid white;
+}
+#team-section .label-bottom .primary-button:hover {
+  background-color: white;
+  color: #100028;
+}
+#team-section .label-bottom a {
+  text-decoration: none;
+  background: transparent;
+}

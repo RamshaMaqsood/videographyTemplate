@@ -1,0 +1,89 @@
+#service-section {
+  background: #100028;
+  padding-bottom: 60px;
+  padding-top: 110px;
+  box-sizing: border-box;
+}
+#service-section .content {
+  display: flex;
+  margin-right: 15px;
+  margin-left: 15px;
+}
+#service-section .content .left {
+  max-width: 33.33333%;
+  padding: 10px 20px;
+  box-sizing: border-box;
+}
+#service-section .content .left .our-services {
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+#service-section .left h2 {
+  color: #ffffff;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 25px;
+  font-size: 36px;
+}
+#service-section .left .para {
+  font-size: 16px;
+  color: #adadad;
+  font-weight: 400;
+  line-height: 26px;
+  margin: 0 0 15px 0;
+}
+#service-section .left .primary-button {
+  font-size: 15px;
+  display: inline-block;
+  font-weight: 700;
+  padding: 14px 32px 12px;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 1;
+  border: 1px solid white;
+}
+#service-section .left a {
+  text-decoration: none;
+  background-color: transparent;
+}
+#service-section .left .primary-button:hover {
+  background-color: white;
+  color: #100028;
+}
+#service-section .content .right {
+  max-width: 66.666%;
+  box-sizing: border-box;
+  padding: 0px 20px 20px 20px;
+}
+#service-section .content #card-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+  gap: 30px;
+}
+#service-section .content #card-section .card img {
+  border: 2px solid #007bff;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+#service-section .content #card-section .card img:hover {
+  cursor: pointer;
+  border: 2px solid white;
+  background-color: #007bff;
+}
+#service-section .content #card-section .card h4 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+#service-section .content #card-section .card p {
+  font-size: 16px;
+  color: #adadad;
+  font-weight: 400;
+  line-height: 26px;
+  margin: 0 0 15px 0;
+}

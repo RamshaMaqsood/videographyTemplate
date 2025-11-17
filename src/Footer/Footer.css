@@ -1,0 +1,137 @@
+#footer-section {
+  background: #0a0119;
+  width: 100%;
+  height: auto;
+}
+#footer-section h5 {
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+#footer-section .footer {
+  margin: 0px 50px 0px 50px;
+  color: #adadad;
+}
+#footer-section .footer .footer-top {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0px 20px 0px;
+  margin-bottom: 70px;
+}
+#footer-section .footer .footer-top .icons .fa {
+  display: inline-block;
+  font-size: 15px;
+  color: #ffffff;
+  height: 40px;
+  width: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  line-height: 44px;
+  text-align: center;
+  margin-right: 6px;
+}
+#footer-section .footer .footer-top .icons .fa:hover {
+  color: #4c4c4c;
+  background-color: white;
+}
+#footer-section .footer .footer-option {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 70px;
+}
+#footer-section .footer .footer-option .part {
+  box-sizing: border-box;
+}
+#footer-section .footer .footer-option .part-1 {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+  position: relative;
+  width: 100%;
+  padding: 5px;
+}
+#footer-section .footer .footer-option .part-2 {
+  flex: 0 0 16.666667%;
+  max-width: 16.666667%;
+}
+#footer-section .footer .footer-option .part-3 {
+  flex: 0 0 16.666667%;
+  max-width: 16.666667%;
+}
+#footer-section .footer .footer-option .part-4 {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+}
+#footer-section .footer .footer-option p {
+  font-weight: 300;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #adadad;
+  line-height: 26px;
+  margin: 0 0 15px 0;
+}
+#footer-section .footer .footer-option .part-1 a {
+  font-size: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  background: transparent;
+}
+#footer-section .footer .footer-option .part-1 a:hover {
+  color: #007bff;
+}
+#footer-section .footer .footer-option ul {
+  padding: 0;
+  margin: 0;
+}
+#footer-section .footer .footer-option ul li {
+  list-style: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+#footer-section .footer .footer-option .part-4 form {
+  position: relative;
+}
+#footer-section .footer .footer-option .part-4 form input {
+  height: 50px;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 45px;
+  border: 1px solid #544e5e;
+  background: transparent;
+  font-size: 16px;
+  color: #adadad;
+  box-sizing: border-box;
+}
+#footer-section .footer .footer-option .part-4 form button {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #ffffff;
+  border: none;
+  height: 50px;
+  width: 50px;
+  background: #00bfe7;
+  line-height: 50px;
+  text-align: center;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+#footer-section .footer .footer-copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 30px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#footer-section .footer .footer-copyright .fa {
+  color: #00bfe7;
+}
+#footer-section .footer .footer-copyright a {
+  text-decoration: none;
+  color: #00bfe7;
+}

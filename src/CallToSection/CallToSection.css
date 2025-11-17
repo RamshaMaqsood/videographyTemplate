@@ -1,0 +1,40 @@
+#callto-section {
+  background: url("assets/images/callto-bg.jpg") no-repeat center/cover;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+#callto-section .container {
+  max-width: 63%;
+  margin-left: 50px;
+}
+#callto-section .container h2 {
+  color: #ffffff;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 55px;
+  margin-bottom: 22px;
+}
+#callto-section .container p {
+  font-size: 15px;
+  color: #ffffff;
+  opacity: 0.7;
+  text-transform: uppercase;
+  margin-bottom: 55px;
+}
+#callto-section .container a {
+  color: #ffffff;
+  background: #00bfe7;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-block;
+  padding: 14px 32px 12px;
+  text-decoration: none;
+}
+#callto-section .container a:hover {
+  color: #00bfe7;
+  background-color: white;
+}

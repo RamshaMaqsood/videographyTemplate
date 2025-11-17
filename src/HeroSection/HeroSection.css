@@ -1,0 +1,61 @@
+#hero-section {
+  background: url("assets/images/hero/hero-1.jpg") no-repeat center/cover;
+  height: 100vh;
+  color: white;
+}
+
+#hero-section #hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 400px;
+}
+
+#hero-section #hero-content #header {
+  background-color: #4c4c4c;
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+#hero-section #header button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+#hero-section #header button:hover {
+  cursor: pointer;
+  color: black;
+  background-color: white;
+}
+
+#hero-section .hero-content h1 {
+  font-size: 40px;
+  width: 40%;
+  margin: 20px 0;
+}
+#hero-section .hero-content button {
+  background: transparent;
+  color: white;
+  border: none;
+  border: 1px solid white;
+  padding: 5px 10px;
+}
+#hero-section .hero-content button:hover {
+  background-color: white;
+  color: #100028;
+  cursor: pointer;
+}
+#hero-section .btns button {
+  border: none;
+  background: transparent;
+  color: white;
+  border-bottom: 1px solid gray;
+  padding: 5px;
+}
+#hero-section .btns button:hover {
+  color: #007bff;
+  cursor: pointer;
+}

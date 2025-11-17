@@ -1,0 +1,44 @@
+#work-section {
+  background-color: #100028;
+  overflow-x: hidden;
+}
+#work-section .work-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 200px);
+  gap: 10px;
+  width: 100vw;
+}
+#work-section .work-gallery .item {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#work-section .work-gallery .img1 {
+  grid-column: 1 / span 2;
+  grid-row: 1;
+}
+#work-section .work-gallery .img2 {
+  grid-column: 3;
+  grid-row: 1;
+}
+#work-section .work-gallery .img3 {
+  grid-column: 4;
+  grid-row: 1;
+}
+#work-section .work-gallery .img4 {
+  grid-column: 5;
+  grid-row: 1 / span 2;
+}
+#work-section .work-gallery .img5 {
+  grid-column: 1;
+  grid-row: 2;
+}
+#work-section .work-gallery .img6 {
+  grid-column: 2;
+  grid-row: 2;
+}
+#work-section .work-gallery .img7 {
+  grid-column: 3 / span 2;
+  grid-row: 2;
+}
